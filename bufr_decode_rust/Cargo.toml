@@ -1,0 +1,13 @@
+[package]
+name = "bufr_decode_rust"
+version = "0.1.0"
+edition = "2024"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+[lib]
+name = "bufr_decode_rust"
+crate-type = ["cdylib"]
+
+[dependencies]
+csv = "1.4.0"
+pyo3 = "0.27.0"
